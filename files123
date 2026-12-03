@@ -3,3 +3,6 @@ git
 git hub
 docker 
 kubernetes
+terraform
+ansible
+sonarcube
